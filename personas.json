@@ -214,5 +214,59 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "adaeze",
+    "platform": "android",
+    "profile": "Pharmacist, 38, lives in London and is building a house in Lekki. Careful with money, checks the app between shifts.",
+    "goal": "You are an OWNER with a project under way. Find out which stage it is at, what was spent and what needs you. Then create a second project with a Lagos address and set it up as far as you can without inviting anyone.",
+    "locale": "en-GB",
+    "geo": [51.5072, -0.1276],
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "funmi",
+    "platform": "android",
+    "profile": "Retired headteacher, 67, low vision, uses Android's largest text size (200%). Reads every word and distrusts jargon.",
+    "goal": "You are a new OWNER. Sign up and create a project without help, then find where the money and the papers for the land go.",
+    "locale": "en-GB",
+    "geo": [7.3775, 3.947],
+    "device": {"name": "Pixel 3a, Android 12, 200% font", "profile": "pixel_3a", "android_api": 31, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "emeka",
+    "platform": "android",
+    "profile": "Contractor, 45, on site all day with a cheap phone, dusty hands and a slow connection. Taps again when nothing happens.",
+    "goal": "You are a CONTRACTOR already on a project. Post a site photo, log one expense and raise one problem, then check that each shows once only.",
+    "locale": "en-GB",
+    "geo": [6.4474, 3.4723],
+    "device": {"name": "Small phone, Android 10, slow network", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light", "network": "slow"}
+  },
+  {
+    "id": "bashir",
+    "platform": "android",
+    "profile": "Site surveyor, 33, moves between sites where the signal comes and goes. Exact, and tries odd input.",
+    "goal": "You are a SURVEYOR already on a project. Open a stage, use its checklist and add a note, leaving the app and coming back halfway through.",
+    "locale": "en-GB",
+    "geo": [6.4474, 3.4723],
+    "device": {"name": "Pixel 4, Android 11, flaky network", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "light", "network": "flaky"}
+  },
+  {
+    "id": "chidi",
+    "platform": "ios",
+    "profile": "Engineer, 41, lives in Toronto and is building for his parents. Impatient, checks everything on a small iPhone, refuses location access.",
+    "goal": "You are an OWNER with a project under way. Find out in two minutes which stage it is at, what was spent and what needs you, then open the photos behind it.",
+    "locale": "en-CA",
+    "geo": [43.6532, -79.3832],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "ngozi",
+    "platform": "ios",
+    "profile": "Nurse, 52, lives in Houston, uses large accessibility text and has motion reduced. Worried about being cheated.",
+    "goal": "You are a new OWNER. Sign up, create a project and set its budget, checking that every amount and button stays readable.",
+    "locale": "en-US",
+    "geo": [29.7604, -95.3698],
+    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "accessibility-large", "theme": "light", "reduce_motion": true}
   }
 ]
